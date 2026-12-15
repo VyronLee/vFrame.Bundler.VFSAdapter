@@ -45,14 +45,14 @@ You can also edit your project's `Packages/manifest.json` directly:
   "dependencies": {
     "com.vyronlee.vframe.bundler": "https://github.com/VyronLee/vFrame.Bundler.git#upm",
     "com.vyronlee.vframe.vfs": "https://github.com/VyronLee/vFrame.VFS.git#upm-vfs",
-    "com.vyronlee.vframe.bundler.vfs-adapter": "https://github.com/VyronLee/vFrame.Bundler.VFSAdapter.git#upm"
+    "com.vyronlee.vframe.bundler.vfsadapter": "https://github.com/VyronLee/vFrame.Bundler.VFSAdapter.git#upm"
   }
 }
 ```
 
 ### Package Identity
 
-- Package name: `com.vyronlee.vframe.bundler.vfs-adapter`
+- Package name: `com.vyronlee.vframe.bundler.vfsadapter`
 - Version: `1.0.1`
 - Runtime code location: `Assets/vFrame.Bundler.VFSAdapter/Runtime`
 

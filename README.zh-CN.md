@@ -45,14 +45,14 @@ https://github.com/VyronLee/vFrame.Bundler.VFSAdapter.git#upm
   "dependencies": {
     "com.vyronlee.vframe.bundler": "https://github.com/VyronLee/vFrame.Bundler.git#upm",
     "com.vyronlee.vframe.vfs": "https://github.com/VyronLee/vFrame.VFS.git#upm-vfs",
-    "com.vyronlee.vframe.bundler.vfs-adapter": "https://github.com/VyronLee/vFrame.Bundler.VFSAdapter.git#upm"
+    "com.vyronlee.vframe.bundler.vfsadapter": "https://github.com/VyronLee/vFrame.Bundler.VFSAdapter.git#upm"
   }
 }
 ```
 
 ### 包标识
 
-- 包名：`com.vyronlee.vframe.bundler.vfs-adapter`
+- 包名：`com.vyronlee.vframe.bundler.vfsadapter`
 - 版本：`1.0.1`
 - 运行时代码目录：`Assets/vFrame.Bundler.VFSAdapter/Runtime`
 

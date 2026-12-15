@@ -18,7 +18,7 @@ Implements `IAssetBundleCreateAdapter` from vFrame.Bundler, backed by `IFileSyst
 - `vFrame.Core` — `CreateAbility<TInstance, TArg>` lifecycle base
 - `vFrame.VFS` — `IFileSystemManager`, `IPackageVirtualFileSystem`, `PathUtils`
 
-Package: `com.vyronlee.vframe.bundler.vfs-adapter` (Unity 2021.3+)
+Package: `com.vyronlee.vframe.bundler.vfsadapter` (Unity 2021.3+)
 
 ## How the Adapter Wires Bundler → VFS
 

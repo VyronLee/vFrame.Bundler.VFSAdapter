@@ -1,7 +1,7 @@
 {
-  "name": "com.vyronlee.vframe.bundler.vfs-adapter",
+  "name": "com.vyronlee.vframe.bundler.vfsadapter",
   "version": "1.0.1",
-  "displayName": "vFrame Bundler VFSAdapter",
+  "displayName": "vFrame Bundler VFS Adapter",
   "description": "Adapter of asset bundle loader to support VFS with vFrame Bundler.",
   "unity": "2021.3",
   "keywords": [
