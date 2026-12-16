@@ -6,7 +6,7 @@
     "com.unity.timeline": "1.7.7",
     "com.unity.ugui": "1.0.0",
     "com.vyronlee.vframe.bundler": "file:../../vFrame.Bundler/Assets/vFrame.Bundler",
-    "com.vyronlee.vframe.core": "file:D:/Workspace/vFrame/vFrame.Core/Assets/vFrame.Core",
+    "com.vyronlee.vframe.core": "file:../../vFrame.Core/Assets/vFrame.Core",
     "com.vyronlee.vframe.vfs": "file:../../vFrame.VFS/Assets/vFrame.VFS",
     "com.unity.modules.animation": "1.0.0",
     "com.unity.modules.assetbundle": "1.0.0",

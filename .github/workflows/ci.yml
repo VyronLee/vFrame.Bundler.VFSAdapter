@@ -25,13 +25,6 @@ jobs:
           for repo in vFrame.Bundler vFrame.Core vFrame.VFS; do
             gh repo clone "VyronLee/$repo" "$repo" -- --depth 1 --branch develop
           done
-          python3 - <<'PY'
-          from pathlib import Path
-          manifest = Path('vFrame.Bundler.VFSAdapter/Packages/manifest.json')
-          manifest.write_text(manifest.read_text().replace(
-              'file:D:/Workspace/vFrame/vFrame.Core/',
-              'file:../../vFrame.Core/'))
-          PY
       - uses: game-ci/unity-test-runner@v4.3.1
         env:
           UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
