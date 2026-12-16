@@ -54,9 +54,9 @@ var bundler = new Bundler(manifest, options);
 
 ## Build & Test
 
-**Compilation**: After editing `.cs` files, verify with:
+**Compilation** (from the repository root): After editing `.cs` files, verify with:
 ```powershell
-dotnet build "D:/Workspace/vFrame/vFrame.Bundler.VFSAdapter/vFrame.Bundler.VFSAdapter.csproj" --no-restore
+dotnet build vFrame.Bundler.VFSAdapter.csproj --no-restore
 ```
 (If `.csproj` missing, regenerate via Unity batch mode or open Unity.)
 
@@ -72,4 +72,4 @@ dotnet build "D:/Workspace/vFrame/vFrame.Bundler.VFSAdapter/vFrame.Bundler.VFSAd
 
 ## Cross-Package Conventions
 
-For workspace-level conventions (Unity 2022.3.62f3, multi-package structure, coding standards, compilation verification), see `D:/Workspace/vFrame/AGENTS.md`.
+For workspace-level conventions (Unity 2022.3.62f3, multi-package structure, coding standards, compilation verification), see `../AGENTS.md`.
